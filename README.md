@@ -32,39 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by General Department of Customs and Excise of Cambodia — 29 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by General Department of Customs and Excise of Cambodia — 29 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KHR | reference | 1115.5 |
-| AUD | KHR | reference | 2694.5 |
-| CAD | KHR | reference | 2876.5 |
-| CHF | KHR | reference | 4799.5 |
-| CNY | KHR | reference | 614 |
-| DKK | KHR | reference | 596 |
-| EUR | KHR | reference | 4451 |
-| GBP | KHR | reference | 5324.5 |
+| AED | KHR | reference | 1115 |
+| AUD | KHR | reference | 2696.5 |
+| CAD | KHR | reference | 2873.5 |
+| CHF | KHR | reference | 4786.5 |
+| CNY | KHR | reference | 613 |
+| DKK | KHR | reference | 595 |
+| EUR | KHR | reference | 4448 |
+| GBP | KHR | reference | 5334.5 |
 | HKD | KHR | reference | 523 |
 | IDR | KHR | reference | 0.223 |
-| INR | KHR | reference | 44.25 |
-| JPY | KHR | reference | 25.525 |
-| KRW | KHR | reference | 3.095 |
+| INR | KHR | reference | 44.28 |
+| JPY | KHR | reference | 25.415 |
+| KRW | KHR | reference | 3.105 |
 | LAK | KHR | reference | 0.182 |
 | MMK | KHR | reference | 1.95 |
-| MYR | KHR | reference | 990 |
-| NGN | KHR | reference | 2.955 |
-| NZD | KHR | reference | 2214 |
-| PHP | KHR | reference | 63.815 |
+| MYR | KHR | reference | 988 |
+| NGN | KHR | reference | 2.945 |
+| NZD | KHR | reference | 2219 |
+| PHP | KHR | reference | 63.86 |
 | RWF | KHR | reference | 2.805 |
-| SAR | KHR | reference | 1091.5 |
-| SEK | KHR | reference | 396.5 |
-| SGD | KHR | reference | 3169 |
+| SAR | KHR | reference | 1090.5 |
+| SEK | KHR | reference | 395 |
+| SGD | KHR | reference | 3165.5 |
 | THB | KHR | reference | 120.5 |
-| TWD | KHR | reference | 124.5 |
-| USD | KHR | reference | 4076 |
+| TWD | KHR | reference | 124 |
+| USD | KHR | reference | 4075 |
 | VND | KHR | reference | 0.1575 |
-| XDR | KHR | reference | 5482.5 |
-| ZAR | KHR | reference | 235.5 |
+| XDR | KHR | reference | 5475 |
+| ZAR | KHR | reference | 235 |
 
 </details>
 
