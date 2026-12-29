@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by General Department of Customs and Excise of Cambodia — 29 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by General Department of Customs and Excise of Cambodia — 29 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
